@@ -8,3 +8,8 @@ Information Technology Undergraduate | Aspiring Data Scientist
 
 [![SmartBite Project](SmartBite.png)](https://github.com/Sanduni-Kaveesha/smartbite-food-ordering-system)
 
+
+[![Online Retail Analytics](online_retail_analytics.jpeg)](https://github.com/Sanduni-Kaveesha/online-retail-analytics)
+
+
+[![Bakery Order System](Bakery_Cake_booking_system.jpeg)](https://github.com/Sanduni-Kaveesha/bakery-order-custom-cake-booking)
