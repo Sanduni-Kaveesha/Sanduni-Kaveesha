@@ -6,6 +6,7 @@ Information Technology Undergraduate | Aspiring Data Scientist
 
 [![NPHA Project](NPHA.jfif)](https://github.com/Sanduni-Kaveesha/npha-machine-learning-project)
 
+
 [![SmartBite Project](SmartBite.png)](https://github.com/Sanduni-Kaveesha/smartbite-food-ordering-system)
 
 
@@ -13,3 +14,6 @@ Information Technology Undergraduate | Aspiring Data Scientist
 
 
 [![Bakery Order System](Bakery_Cake_booking_system.jpeg)](https://github.com/Sanduni-Kaveesha/bakery-order-custom-cake-booking)
+
+
+[![Energy Atlas Project](Energy-Atlas-Cover.png)](https://github.com/Sanduni-Kaveesha/energy-atlas-power-bi)
